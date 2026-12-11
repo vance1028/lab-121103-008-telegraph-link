@@ -1,0 +1,5 @@
+scenario,port,configuration,start,end,extremum,lower,upper,qualifier,range
+normal,branch,original,1.42,1.54,positive,0.095,0.156,interval,2
+normal,branch,original,1.60,1.72,negative,-0.105,-0.041,interval,2
+boundary,branch,original,1.44,1.53,positive,0.08,0.23,clipped,1
+boundary,branch,original,1.60,1.72,negative,-0.23,-0.077,clipped_negative,1

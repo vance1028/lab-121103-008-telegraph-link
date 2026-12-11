@@ -1,0 +1,6 @@
+scenario,channel,record,arrival,revision,first_tick,stable_tick,new_range,anchor1_tick,anchor1_lo,anchor1_hi,anchor2_tick,anchor2_lo,anchor2_hi
+normal,range,SR1,1.70,1,41300,41450,2,40000,3.999,4.001,50000,4.999,5.001
+boundary,range,SR2,1.84,1,44450,44600,2,40000,4.000,4.020,50000,5.190,5.210
+boundary,range,SR2,1.90,2,44450,44600,2,40000,3.999,4.001,50000,4.999,5.001
+boundary,range,SR2,1.91,2,44450,44600,2,40000,3.999,4.001,50000,4.999,5.001
+boundary,source,SS1,1.83,1,31000,31000,0,30000,2.999,3.001,50000,4.999,5.001

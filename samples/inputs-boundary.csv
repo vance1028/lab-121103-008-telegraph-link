@@ -1,0 +1,4 @@
+kind,port,t_start,t_end,lower,upper,qualifier,configuration
+first_voltage,branch_end,1.40,1.56,0.22,0.50,clipped,original
+confirmation,main_end,3.40,4.03,0.055,0.45,limit,next
+request,branch_end,4.30,4.95,0.05,0.05,duration,next
